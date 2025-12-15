@@ -1,4 +1,4 @@
-// Datos de productos crediticios
+// Datos de productos
 export const creditsData = [
   {
     id: 1,

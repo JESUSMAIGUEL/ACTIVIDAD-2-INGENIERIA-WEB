@@ -31,6 +31,7 @@ function App() {
         <p>&copy; 2025 CreditSmart. Todos los derechos reservados.</p>
       </footer>
     </div>
+    
   )
 }
 
